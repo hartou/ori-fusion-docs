@@ -46,7 +46,7 @@ The button for the room does not show on a computer.
 
 ## 5. Put it online
 
-Choose **File > Publish...** and publish the page. Placing the model in a room only works on a page that is online.
+Choose **File > Publish...** and [publish the page](./publish.md). Placing the model in a room only works on a page that is online.
 
 ## 6. Place it in your room
 
