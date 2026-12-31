@@ -18,7 +18,7 @@ What you can add is at the top, in groups: **Page**, **Basics**, **Form**, **Dat
 
 Click a part to add it, or drag it to its place.
 
-![An empty page in Ori Fusion, with the parts at the top and the brand colors at the right](./first-page.png)
+![An empty page in Ori Fusion, with the parts at the top and the brand colors at the right](../../images/first-page.png)
 
 ## 2. Write your text
 

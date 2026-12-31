@@ -41,7 +41,7 @@ Choose **Undo** at the top, or press **Ctrl+Z**. It also takes back what your ag
 2. Choose a version. You see how the page looked, what changed, and who did it: you or your agent.
 3. Choose **Go back to this version**.
 
-![The version history, with a list of versions, a picture of the older page, and the button Go back to this version](./version-history.png)
+![The version history, with a list of versions, a picture of the older page, and the button Go back to this version](../../images/version-history.png)
 
 Going back also keeps the page that you have now, so you can change your mind.
 

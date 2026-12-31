@@ -27,13 +27,7 @@ You do this once. After that, Ori Fusion can publish all your pages.
 5. Copy the token. Vercel shows it only once.
 6. Go back to Ori Fusion, and choose **Use the copied key**.
 
-<img
-  src={require('./publish-connect-vercel.png').default}
-  alt="The Publish window, with the three steps to connect Vercel and the buttons Open Vercel and Use the copied key"
-  width="520"
-  height="436"
-  style={{maxWidth: '100%', height: 'auto', borderRadius: '0.5rem'}}
-/>
+![The Publish window, with the three steps to connect Vercel and the buttons Open Vercel and Use the copied key](../../images/publish-connect-vercel.png)
 
 The window now says which account your page goes to.
 

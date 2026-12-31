@@ -29,7 +29,7 @@ On a phone, the columns are below each other.
 2. In **Names**, write the name of each tab on a line of its own. A new line makes a new tab.
 3. Click a tab to open it, and add to it what belongs there.
 
-![Tabs on a page, with the names of the tabs in the settings at the right](./tabs.png)
+![Tabs on a page, with the names of the tabs in the settings at the right](../../images/tabs.png)
 
 From inside a tab, **Add or remove tabs...** leads back to these settings.
 

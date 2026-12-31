@@ -26,7 +26,7 @@ Click the picture. In **Settings** at the right, write in **Picture description*
 
 If the picture is only there to look nice, choose **Decoration only** instead.
 
-![A picture on the page, and its settings at the right: Change picture, Show in folder, Crop and Picture description](./pictures.png)
+![A picture on the page, and its settings at the right: Change picture, Show in folder, Crop and Picture description](../../images/pictures.png)
 
 A red dot next to **Settings** means that the description is still missing.
 

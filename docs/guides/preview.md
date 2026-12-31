@@ -17,7 +17,7 @@ Choose **Back to editing** to go on.
 
 Next to **Preview** are three pictures of a screen: desktop, tablet and phone. Choose one, in the preview or while you edit.
 
-![The page in the preview, at the size of a phone, with the button Back to editing](./preview.png)
+![The page in the preview, at the size of a phone, with the button Back to editing](../../images/preview.png)
 
 Most parts fit by themselves. Columns, for example, are below each other on a phone.
 

@@ -17,7 +17,7 @@ A price list, opening hours, results: put them on the page from a file, or type 
 4. Click a name to change it.
 5. Choose **Add as a table**.
 
-![The window to add a CSV file: two of four columns are ticked, with the first rows below them](./table-add.png)
+![The window to add a CSV file: two of four columns are ticked, with the first rows below them](../../images/table-add.png)
 
 What is hidden in Excel is left out. Old Excel files (`.xls`) do not work: open them in Excel, and save them as **Excel Workbook (.xlsx)**.
 

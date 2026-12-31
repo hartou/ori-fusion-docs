@@ -7,13 +7,7 @@ description: Show a 3D model that visitors turn on the page, and place in their 
 
 Visitors turn the model on your page. With a phone, they can also see it in their own room.
 
-<img
-  src={require('./3d-model-in-a-room.jpg').default}
-  alt="A 3D astronaut standing on a book, next to a vase of red flowers, seen through a phone"
-  width="900"
-  height="975"
-  style={{width: '100%', maxWidth: '26rem', height: 'auto', borderRadius: '0.5rem'}}
-/>
+![A 3D astronaut standing on a book, next to a vase of red flowers, seen through a phone](../../images/3d-model-in-a-room.jpg)
 
 **You need** Ori Fusion 0.1.1-beta.7.3.3 or later, a [connected AI agent](../connect-an-agent.md), and an account at Vercel to put the page online.
 

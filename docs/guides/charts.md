@@ -13,7 +13,7 @@ description: Show the numbers of a CSV or Excel file as bars, columns, a line or
 2. In **Settings** at the right, choose **Add CSV...**, **Add Excel...** or **Type a table...**
 3. Look at the first rows, and choose **Add**.
 
-![A column chart with the cakes sold in four months, and its settings at the right](./charts.png)
+![A column chart with the cakes sold in four months, and its settings at the right](../../images/charts.png)
 
 Is the data in your project already? Then choose it in **Data** instead.
 

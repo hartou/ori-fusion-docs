@@ -19,7 +19,7 @@ Code can do anything on your page, and see what visitors type there. Only paste 
 2. In Ori Fusion, choose **Code** in the group **Extras**.
 3. In **Settings** at the right, paste it in **Code**.
 
-![A block with code on the page, and the field for the code in the settings at the right](./code.png)
+![A block with code on the page, and the field for the code in the settings at the right](../../images/code.png)
 
 While you edit, you see only a line that says where the code comes from. It does not run there.
 

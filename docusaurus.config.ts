@@ -7,7 +7,8 @@ const CONTACT = 'https://oristud.io/contact';
 const config: Config = {
   title: 'Ori Fusion',
   tagline: 'Build websites by hand and with your AI agent, on the same live page.',
-  favicon: 'img/ori-mark.svg',
+  favicon: 'ori-mark.svg',
+  staticDirectories: ['images'],
   future: { v4: true },
 
   // Where the website is. Whoever puts it online sets these.
@@ -39,7 +40,7 @@ const config: Config = {
     colorMode: { respectPrefersColorScheme: true },
     navbar: {
       title: 'Ori Fusion',
-      logo: { alt: '', src: 'img/ori-mark.svg' },
+      logo: { alt: '', src: 'ori-mark.svg' },
       items: [
         { type: 'docSidebar', sidebarId: 'docs', label: 'Documentation', position: 'left' },
         { href: DOWNLOAD, label: 'Download', position: 'right' },

@@ -24,7 +24,7 @@ For this example, the file `Menu.csv` has a column with the name of a picture, a
 2. Untick what your page does not need, and choose **Only add**.
 3. In the same group, choose **List**.
 
-![Three cards next to each other, each with a picture, a name and a price, and the settings of the list at the right](./cards.png)
+![Three cards next to each other, each with a picture, a name and a price, and the settings of the list at the right](../../images/cards.png)
 
 In **Settings** at the right, choose how many cards are **Next to each other**, and how many **Rows to show**.
 

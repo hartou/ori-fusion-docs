@@ -33,7 +33,7 @@ Use an MP4 file with H.264, or WebM. Videos from an iPhone are often MOV, which 
 2. In Ori Fusion, choose **Video** in the group **Basics**.
 3. Paste the link below **Or the link of a YouTube video**, and choose **OK**.
 
-![The window that asks for a video: Choose a file, or the link of a YouTube video](./video.png)
+![The window that asks for a video: Choose a file, or the link of a YouTube video](../../images/video.png)
 
 In **Settings**, change the **Name on the cover**, or choose a **Cover picture...** of your own.
 

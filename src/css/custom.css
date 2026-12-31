@@ -25,3 +25,8 @@
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* Photos are large, and need less room than pictures of the app. */
+.markdown img[src$='.jpg'] {
+  max-width: min(26rem, 100%);
+}

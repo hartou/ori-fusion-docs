@@ -12,7 +12,7 @@ Do this once, before you publish a page for the first time.
 1. Choose **File > Page settings...**
 2. Fill in the three fields, and choose **OK**.
 
-![The window Page settings, with a title, a description and a language](./page-settings.png)
+![The window Page settings, with a title, a description and a language](../../images/page-settings.png)
 
 | Field | What it does |
 | --- | --- |

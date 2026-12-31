@@ -13,7 +13,7 @@ description: Put a map with your address on the page, also for a place that has 
 2. In **Settings** at the right, type your address in **Address**.
 3. Choose the right place from the list.
 
-![A new map on the page, and its settings at the right: Address, Coordinates, Pick on the map, Shows and Cover picture](./maps.png)
+![A new map on the page, and its settings at the right: Address, Coordinates, Pick on the map, Shows and Cover picture](../../images/maps.png)
 
 ## Without an address
 

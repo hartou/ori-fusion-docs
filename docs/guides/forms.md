@@ -32,7 +32,7 @@ In **Settings** at the right:
 - **Required** means that visitors cannot send the form without an answer.
 - **Kind** turns the question into another kind.
 
-![A form with a dropdown, and the settings of the dropdown at the right: Kind, Choices, Shown first and Required](./forms.png)
+![A form with a dropdown, and the settings of the dropdown at the right: Kind, Choices, Shown first and Required](../../images/forms.png)
 
 If you clicked only the field or its label, **Kind and other settings...** brings you to the settings of the whole question.
 

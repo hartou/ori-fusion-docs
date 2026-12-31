@@ -25,7 +25,7 @@ Do this when you mean a place, or several things together.
 2. Hold the mouse button down, and draw around what you mean. To stop without a drawing, press **Esc**.
 3. Write your comment, and choose **Save**.
 
-![A red line drawn around a button on the page, with a pin that has the number 1](./comment-and-draw.png)
+![A red line drawn around a button on the page, with a pin that has the number 1](../../images/comment-and-draw.png)
 
 A drawing belongs to the screen size that you made it on. On another size you see only its pin. Click the pin to go back to the right size.
 
@@ -43,7 +43,7 @@ While it works, you see at the top what it does. You can go on too: when you typ
 
 The pin changes its color: coral when the agent asks you something, and grey when the comment is done. Click the pin to read the answer, and to reply.
 
-![The window of a comment, with what the person wrote, the question of the agent, and a box to reply](./comment-answer.png)
+![The window of a comment, with what the person wrote, the question of the agent, and a box to reply](../../images/comment-answer.png)
 
 Right-click a pin for the rest: **Edit comment**, **Done**, **Not done yet** and **Delete comment**.
 
