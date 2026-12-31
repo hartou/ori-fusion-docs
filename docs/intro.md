@@ -17,8 +17,9 @@ Ori Fusion is a beta. Keep copies of pages that matter to you.
 
 1. [Install Ori Fusion](./install.md)
 2. [Connect an AI agent](./connect-an-agent.md)
-3. [Publish your page](./guides/publish.md)
-4. Try something special: [show a 3D model, and place it in a room with a phone](./guides/3d-model.md)
+3. [Make your first page](./guides/first-page.md)
+4. [Publish your page](./guides/publish.md)
+5. Try something special: [show a 3D model, and place it in a room with a phone](./guides/3d-model.md)
 
 ## Get help
 
