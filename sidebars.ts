@@ -16,6 +16,7 @@ const sidebars: SidebarsConfig = {
     group('Add to your page', ['pictures', 'menu-columns-tabs', 'forms', 'video', 'maps', '3d-model', 'code']),
     group('Use your data', ['tables', 'cards', 'charts']),
     group('Put it online', ['page-settings', 'publish', 'export']),
+    'faq',
   ],
 };
 
