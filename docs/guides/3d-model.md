@@ -42,9 +42,11 @@ Choose **File > Publish...** and publish the page. Placing the model in a room o
 
 ## 6. Place it in your room
 
-1. On your phone, open the address of the page in **Safari** (iPhone) or **Chrome** (Android). Do not open it inside another app, such as a chat.
+1. On your phone, open the address of the page in **Safari** or **Chrome**. Do not open it inside another app, such as a chat.
 2. Tap the button on the model.
-3. Point the camera at the floor, and move the phone slowly until the model appears.
+3. Point the camera at the floor or a table, and move the phone slowly until the model appears.
+
+Tried on an iPhone, in Safari and in Chrome. We have not tried it on Android yet.
 
 ## If it does not work
 
