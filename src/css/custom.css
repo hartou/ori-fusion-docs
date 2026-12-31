@@ -1,0 +1,27 @@
+/* The colors of the Ori Fusion mark. */
+:root {
+  --ifm-color-primary: #405bee;
+  --ifm-color-primary-dark: #2443ec;
+  --ifm-color-primary-darker: #1638eb;
+  --ifm-color-primary-darkest: #102cc4;
+  --ifm-color-primary-light: #5c73f0;
+  --ifm-color-primary-lighter: #6a7ff1;
+  --ifm-color-primary-lightest: #94a3f5;
+  --ifm-font-family-base: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #94a3f5;
+  --ifm-color-primary-dark: #768af2;
+  --ifm-color-primary-darker: #677df1;
+  --ifm-color-primary-darkest: #3a57ed;
+  --ifm-color-primary-light: #b2bcf8;
+  --ifm-color-primary-lighter: #c1c9f9;
+  --ifm-color-primary-lightest: #eef0fe;
+}
+
+/* What people paste in a chat is text, so all of it has to show. */
+.language-text code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
