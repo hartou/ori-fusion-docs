@@ -50,6 +50,7 @@ const config: Config = {
       links: [
         { label: "What's new", href: DOWNLOAD },
         { label: 'Contact', href: CONTACT },
+        { label: 'Credits', to: '/credits' },
       ],
       copyright: `Copyright © ${new Date().getFullYear()} Ireti Technologies, Inc.`,
     },

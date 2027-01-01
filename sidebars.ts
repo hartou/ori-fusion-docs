@@ -17,6 +17,7 @@ const sidebars: SidebarsConfig = {
     group('Use your data', ['tables', 'cards', 'charts']),
     group('Put it online', ['page-settings', 'publish', 'export']),
     'faq',
+    'credits',
   ],
 };
 

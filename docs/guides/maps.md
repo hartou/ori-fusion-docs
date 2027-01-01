@@ -33,4 +33,4 @@ Then write in **Address** how people find it, in your own words, such as "Next t
 
 They see a cover with your address first. When they click it, the map opens on your page. **Directions** shows them the way from where they are.
 
-The map comes from OpenStreetMap, which hears of your visitors only after that click.
+The map comes from OpenStreetMap, which hears of your visitors only after that click. Its name stays below the map, because [its license asks for that](../credits.md).
